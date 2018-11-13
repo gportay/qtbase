@@ -57,7 +57,7 @@ template <> struct QListSpecialMethods<QByteArray>
 {
 #ifndef Q_QDOC
 protected:
-    ~QListSpecialMethods() {}
+    ~QListSpecialMethods() = default;
 #endif
 public:
     inline QByteArray join() const

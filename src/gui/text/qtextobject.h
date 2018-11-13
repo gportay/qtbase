@@ -249,6 +249,9 @@ public:
     public:
         iterator() : p(Q_NULLPTR), b(0), e(0), n(0) {}
         iterator(const iterator &o) : p(o.p), b(o.b), e(o.e), n(o.n) {}
+#if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
+        iterator &operator=(const iterator &o) = default;
+#endif
 
         QTextFragment fragment() const;
 
