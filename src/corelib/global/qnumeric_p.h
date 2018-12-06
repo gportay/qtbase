@@ -49,6 +49,7 @@
 #include "QtCore/qglobal.h"
 
 #include <limits>
+#include <sys/types.h>
 
 #if defined(Q_CC_MSVC) && !defined(Q_OS_WINCE)
 #  include <intrin.h>
