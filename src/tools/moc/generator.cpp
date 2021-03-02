@@ -41,6 +41,8 @@
 #include <QtCore/qjsonvalue.h>
 #include <QtCore/qjsonarray.h>
 #include <QtCore/qplugin.h>
+
+#include <limits>
 #include <stdio.h>
 
 #include <private/qmetaobject_p.h> //for the flags.
